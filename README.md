@@ -231,24 +231,6 @@ work/
 ```
 
 ---
-<a name="author"></a>
-## 👨‍💻 Author
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=Muhammad+Ammaar+Quadri)](https://git.io/typing-svg)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=600&lines=FlyRank+ML+Internship+Intern)](https://git.io/typing-svg)
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-ammaarquadri-181717?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=000000)](https://github.com/ammaarquadri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ammaarquadri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=000000)](https://linkedin.com/in/ammaarquadri)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-FF00FF?style=for-the-badge&logo=vercel&logoColor=00F0FF&labelColor=000000)](https://ammaar-quadri-123.vercel.app/)
-
-</div>
-
----
 
 <p align="center">
   ⚡ Personal progress log maintained by <a href="https://github.com/ammaarquadri">@ammaarquadri</a>
